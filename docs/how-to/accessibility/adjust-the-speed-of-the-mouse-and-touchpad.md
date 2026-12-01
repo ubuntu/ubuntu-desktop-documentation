@@ -1,6 +1,6 @@
 ---
 myst:
-  html_meta:
+  html_meta:100%
     description: Change the pointer speed of your mouse or touchpad in Ubuntu Desktop if the pointer moves too fast or too slowly.
 ---
 
