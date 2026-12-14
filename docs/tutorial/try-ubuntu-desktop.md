@@ -11,6 +11,10 @@ sequential_nav: both
 (try-ubuntu-desktop)=
 # Try Ubuntu Desktop
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/tutorial/try-ubuntu-desktop).
+:::
+
 In this tutorial, you'll try Ubuntu Desktop 26.04 LTS on your computer without making any permanent changes. Ubuntu Desktop will run from a USB drive and your data will be safe.
 
 
