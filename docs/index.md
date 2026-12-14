@@ -8,6 +8,12 @@ myst:
 
 Ubuntu Desktop is an open-source operating system that powers millions of PCs and laptops around the world. It supports daily user needs, as well as professional content creation, software development and AI/ML use cases.
 
+Home page:
+:::{important}
+This documentation will move to its new home, [the Ubuntu OS documentation](https://ubuntu.com/os/docs/latest/), in early 2027. Please update your bookmarks and links. After December 12th, all updates to the Desktop content will be made in the OS documentation. See our [announcement on Discourse](https://discourse.ubuntu.com/t/announcement-the-ubuntu-os-documentation/92776) for more details.
+:::
+
+
 :::{toctree}
 :hidden:
 :maxdepth: 2
