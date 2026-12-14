@@ -7,6 +7,10 @@ myst:
 (record-the-screen)=
 # Record the screen
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/graphical-interface/record-the-screen).
+:::
+
 You can record a video of your screen. The video either captures your whole screen or a selected region. It's saved as a WebM or MP4 video file.
 
 1. Press {kbd}`PrintScr` and switch to {guilabel}`Record Screen`.

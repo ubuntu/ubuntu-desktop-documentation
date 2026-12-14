@@ -10,6 +10,10 @@ myst:
 (switch-between-an-lts-and-interim-release)=
 # Switch between an LTS and interim release
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/system-management/releases-and-support/switch-between-an-lts-and-interim-release).
+:::
+
 Ubuntu releases come in two types with different life cycles: Long Term Support (LTS) releases and interim releases. You can reconfigure your system from one type to another.
 
 ## The difference between release types

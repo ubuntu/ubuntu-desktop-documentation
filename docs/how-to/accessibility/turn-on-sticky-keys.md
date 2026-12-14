@@ -10,6 +10,10 @@ myst:
 (turn-on-sticky-keys)=
 # Turn on sticky keys
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/accessibility/mobility-impairments/turn-on-sticky-keys).
+:::
+
 *Sticky keys* allows you to type keyboard shortcuts one key at a time rather than having to hold down all of the keys at once. For example, the {kbd}`Super+Tab` shortcut switches between windows. Without sticky keys turned on, you would have to hold down both keys at the same time; with sticky keys turned on, you would press {kbd}`Super` and then {kbd}`Tab` to do the same.
 
 You might want to turn on sticky keys if you find it difficult to hold down several keys at once.

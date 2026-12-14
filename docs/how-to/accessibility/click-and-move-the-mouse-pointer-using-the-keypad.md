@@ -10,6 +10,10 @@ myst:
 (click-and-move-the-mouse-pointer-using-the-keypad)=
 # Click and move the mouse pointer using the keypad
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/accessibility/mobility-impairments/click-and-move-the-mouse-pointer-using-the-keypad).
+:::
+
 If you have difficulties using a mouse or other pointing device, you can control the mouse pointer using the numeric keypad on your keyboard. This feature is called **mouse keys**.
 
 1. Open the Activities overview and start typing **accessibility**.

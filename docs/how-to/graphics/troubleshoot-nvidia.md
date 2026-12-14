@@ -10,6 +10,10 @@ myst:
 (troubleshoot-your-nvidia-gpu-and-drivers)=
 # Troubleshoot your NVIDIA GPU and drivers
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/graphical-interface/gpu-drivers/troubleshoot-nvidia).
+:::
+
 You can monitor the state of your NVIDIA GPU and resolve common issues.
 
 This guide assumes that you're using the proprietary NVIDIA drivers. Refer to {ref}`install-nvidia-drivers` first.

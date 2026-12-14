@@ -7,6 +7,10 @@ myst:
 (troubleshoot-bluetooth)=
 # Bluetooth 
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/graphical-interface/troubleshoot/bluetooth).
+:::
+
 As the Bluetooth stack is complex, multiple reasons may cause problems with Bluetooth devices such as phones or headsets.
 
 If you do not know why the problem is happening, first consult the [Hardware problems](https://help.ubuntu.com/stable/ubuntu-help/bluetooth.html.en#problems) section or create a [thread on the Discourse](https://discourse.ubuntu.com/c/support-and-help/306) with a detailed description of your problem.

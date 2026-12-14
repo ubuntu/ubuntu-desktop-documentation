@@ -10,6 +10,10 @@ myst:
 (improve-screen-reader-usability)=
 # Improve screen reader usability
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/accessibility/visual-impairments/improve-screen-reader-usability).
+:::
+
 Ubuntu Desktop might present some challenges when using the screen reader. If you experience difficulty, the following tips can help enhance the screen reader experience.
 
 :::{note}

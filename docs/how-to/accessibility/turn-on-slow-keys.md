@@ -10,6 +10,10 @@ myst:
 (turn-on-slow-keys)=
 # Turn on slow keys
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/accessibility/mobility-impairments/turn-on-slow-keys).
+:::
+
 Turn on *slow keys* if you would like there to be a delay between pressing a key and that letter being displayed on the screen. This means that you have to hold down each key you want to type for a little while before it appears. Use slow keys if you accidentally press several keys at a time when you type, or if you find it difficult to press the right key on the keyboard first time.
 
 1. Open the Activities overview and start typing **accessibility**.

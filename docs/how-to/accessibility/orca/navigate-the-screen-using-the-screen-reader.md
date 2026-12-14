@@ -10,6 +10,10 @@ myst:
 (navigate-the-screen-using-the-screen-reader)=
 # Navigate the screen using the screen reader
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/accessibility/visual-impairments/navigate-the-screen-using-the-screen-reader).
+:::
+
 You can use the following screen reader commands to identify windows, interact with interface elements and read text in applications.
 
 To start the screen reader and learn its basic control, go to {ref}`get-started-with-the-screen-reader`.

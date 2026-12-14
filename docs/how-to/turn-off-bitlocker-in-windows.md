@@ -10,6 +10,10 @@ myst:
 (turn-off-bitlocker-in-windows)=
 # Turn off BitLocker in Windows
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/installation/dual-boot/turn-off-bitlocker-in-windows).
+:::
+
 You can disable the BitLocker disk encryption used by Windows so that Ubuntu can access the data. This might be necessary to install Ubuntu alongside Windows.
 
 To learn more about BitLocker and its implications for Ubuntu, see {ref}`bitlocker-during-ubuntu-installation`.

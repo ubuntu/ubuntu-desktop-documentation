@@ -10,6 +10,10 @@ myst:
 (change-the-default-terminal)=
 # Change the default terminal
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/graphical-interface/change-the-default-terminal).
+:::
+
 The default terminal, or terminal emulator, is the application that opens when you press {kbd}`Ctrl+Alt+T`. If multiple terminal emulators are installed, you can configure which one is the default.
 
 :::{note}

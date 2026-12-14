@@ -15,6 +15,10 @@ Previously linked: https://help.ubuntu.com/community/Repositories/Ubuntu, https:
 (add-a-software-repository)=
 # Add a software repository
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/software/configuration-and-sources/add-a-software-repository).
+:::
+
 In addition to official Ubuntu sources, software is also available from third-party, community-maintained sources. If you want to install software from a third-party software repository, you must add it to Ubuntu's list of available repositories.
 
 :::{warning}

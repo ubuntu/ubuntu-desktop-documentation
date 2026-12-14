@@ -10,6 +10,10 @@ myst:
 (simulate-a-right-mouse-click)=
 # Simulate a right mouse click
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/accessibility/mobility-impairments/simulate-a-right-mouse-click).
+:::
+
 You can right-click by holding down the left mouse button. This is useful if you find it difficult to move your fingers individually on one hand, or if your pointing device only has a single button.
 
 1. Open the Activities overview and start typing **accessibility**.

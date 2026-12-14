@@ -7,6 +7,10 @@ myst:
 (graphics)=
 # Graphics
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/graphical-interface/gpu-drivers/).
+:::
+
 You can configure your graphics card (GPU), install drivers and monitor your GPU's performance.
 
 ## NVIDIA GPUs

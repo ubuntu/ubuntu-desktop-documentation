@@ -10,6 +10,10 @@ myst:
 (add-dictionary-entries)=
 # Add, edit, or remove dictionary entries
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/accessibility/visual-impairments/add-dictionary-entries).
+:::
+
 Speech synthesizers may mispronounce certain strings like "LOL" or "a11y".  
 This page lets you configure Orca’s pronunciation dictionary with application-specific overrides.
 

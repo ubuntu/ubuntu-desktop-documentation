@@ -10,6 +10,10 @@ myst:
 (remove-an-application)=
 # Remove an application
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/software/packages/remove-an-application).
+:::
+
 An application is software that has a graphical user interface (GUI). You can use *App Center* to remove applications that you no longer use.
 
 Applications are available in {ref}`two formats <snap-and-deb-packages>`: snap packages ("snaps") and Debian packages ("debs"). Some applications are available in both formats. In such a case, the snap will be listed first in App Center.

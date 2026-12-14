@@ -12,6 +12,10 @@ relatedlinks: "https://docs.nvidia.com/datacenter/tesla/drivers/driver-lifecycle
 (install-nvidia-drivers)=
 # Install NVIDIA drivers
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/graphical-interface/gpu-drivers/install-nvidia-drivers).
+:::
+
 If you have an NVIDIA GPU, you can install official NVIDIA drivers to improve desktop and gaming performance or support computing tasks.
 
 :::{warning}

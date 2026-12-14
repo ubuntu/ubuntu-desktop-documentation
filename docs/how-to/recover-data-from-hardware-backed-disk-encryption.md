@@ -10,6 +10,10 @@ myst:
 (recover-data-from-hardware-backed-disk-encryption)=
 # Recover data from hardware-backed disk encryption
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/installation/disk-encryption/recover-data-from-hardware-backed-disk-encryption).
+:::
+
 If you know your {ref}`recovery key <tpm-fde-recovery-key>`, you can access the data on your disk secured with {ref}`hardware-backed disk encryption <hardware-backed-disk-encryption>` (TPM/FDE) even from a different system. For example, you can unlock the disk while a live Linux session is running on your computer, or after you've connected the disk to another computer.
 
 
