@@ -6,6 +6,10 @@ myst:
 
 # Key bindings preferences
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/orca-preferences/orca-preferences-key-binding).
+:::
+
 ## Orca Modifier Keys
 
 The Screen Reader Modifier Key(s) combo box allows you to select which key or keys will serve as the Orca Modifier. The available options are:

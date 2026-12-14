@@ -11,6 +11,10 @@ relatedlinks: "[Intel &#32; RST &#32; documentation](https://www.intel.com/conte
 (intel-rst-during-ubuntu-installation)=
 # Intel RST during Ubuntu installation
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/reference/storage/intel-rst-during-ubuntu-installation).
+:::
+
 Intel Rapid Storage Technology (RST) is a solution built into a range of Intel chipsets. On platforms that have RST support built and enabled in the firmware (BIOS or UEFI), RST enables users to group and manage multiple disks as a single volume. This functionality is known as the Redundant Array of Independent Disks (RAID).
 
 RAID offers various advantages over the use of several independent disks. RAID supports multiple configurations (*levels*) which focus on performance and redundancy.

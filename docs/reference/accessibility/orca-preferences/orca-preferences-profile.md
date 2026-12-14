@@ -6,6 +6,10 @@ myst:
 
 # Profiles 
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/orca-preferences/orca-preferences-profile).
+:::
+
 The **Profiles** section lets you manage multiple Orca configurations.
 
 **Active Profile**

@@ -10,6 +10,10 @@ myst:
 (hardware-backed-disk-encryption-requirements)=
 # Hardware-backed disk encryption requirements
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/reference/storage/hardware-backed-disk-encryption-requirements).
+:::
+
 Ubuntu checks certain system requirements before it allows you to enable {ref}`hardware-backed disk encryption <hardware-backed-disk-encryption>` (TPM/FDE) on your system. Generally, **most systems based on Intel and AMD processors made since 2018** are compatible with TPM/FDE. On most systems made since 2021, the disk can unlock automatically by default.
 
 Your hardware must meet the following requirements to support TPM/FDE:

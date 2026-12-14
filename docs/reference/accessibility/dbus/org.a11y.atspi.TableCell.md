@@ -1,5 +1,9 @@
 # org.a11y.atspi.TableCell
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/at-spi-dbus-xml-interfaces/org.a11y.atspi.TableCell).
+:::
+
  
 
 ## Properties[]{#org.a11y.atspi.TableCell Description} {#org.a11y.atspi.TableCell Properties}
