@@ -7,6 +7,10 @@ myst:
 (why-we-use-the-terminal-on-linux)=
 # Why we use the terminal on Linux
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/about-ubuntu/why-we-use-the-terminal-on-linux).
+:::
+
 The history of the Linux command line dates back to the 1970s. We still use this interface today in a much updated form.
 
 During the formative years of the computer industry, one of the early operating systems was called Unix. It was designed to run as a multi-user system on mainframe computers, with users connecting to it remotely via individual **terminals**. These terminals were pretty basic by modern standards: just a keyboard and screen, with no power to run programs locally. Instead they would just send keystrokes to the server and display any data they received on the screen. There was no mouse, no fancy graphics, not even any choice of color. Everything was sent as text, and received as text. Obviously, therefore, any programs that ran on the mainframe had to produce text as an output and accept text as an input.

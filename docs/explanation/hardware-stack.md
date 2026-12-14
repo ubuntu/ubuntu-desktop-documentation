@@ -7,6 +7,10 @@ myst:
 (hardware-stack)=
 # Hardware stack
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/system-management/hardware/hardware-stack).
+:::
+
 This section provides detailed explanations about various components that comprise Ubuntu Desktop hardware stack, a role of each component and how they work together. Where applicable, links to documentation on common issues with specific components are included.
 
 ## Bluetooth

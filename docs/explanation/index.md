@@ -1,6 +1,10 @@
 (explanation)=
 # Explanation
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/).
+:::
+
 Our explanatory and conceptual guides are written to provide a better understanding of how Ubuntu Desktop works and how it can be used and configured.
 
 ## Introduction
