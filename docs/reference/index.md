@@ -1,6 +1,10 @@
 (reference)=
 # Reference
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/reference/).
+:::
+
 These documents provide technical information such as cheat sheets, specifications, APIs and architecture overviews.
 
 ## Installation

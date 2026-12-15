@@ -10,6 +10,10 @@ myst:
 (read-screen-aloud)=
 # Read the screen aloud
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/accessibility/visual-impairments/read-screen-aloud).
+:::
+
 You can enable the Orca screen reader, which speaks the user interface.
 
 To learn its basic control, go to {ref}`get-started-with-the-screen-reader`.

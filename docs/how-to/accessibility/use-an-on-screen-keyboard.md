@@ -10,6 +10,10 @@ myst:
 (use-an-on-screen-keyboard)=
 # Use an on-screen keyboard
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/accessibility/mobility-impairments/use-an-on-screen-keyboard).
+:::
+
 If you do not have a keyboard attached to your computer or prefer not to use it, you can turn on the *on-screen keyboard* to enter text.
 
 :::{note}

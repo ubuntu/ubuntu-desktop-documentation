@@ -12,6 +12,10 @@ relatedlinks: "https://docs.nvidia.com/datacenter/tesla/drivers/driver-lifecycle
 (build-your-own-nvidia-modules-using-the-dkms-package)=
 # Build your own NVIDIA modules using the DKMS package
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/graphical-interface/gpu-drivers/build-your-own-nvidia-modules-using-the-dkms-package).
+:::
+
 By using the Dynamic Kernel Module Support ({term}`DKMS`) driver package, you can build the NVIDIA driver for the exact kernel that you're running. This is useful when you're using a custom kernel or when the standard NVIDIA packages are missing or lagging in release.
 
 :::{warning}

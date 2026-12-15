@@ -11,6 +11,10 @@ sequential_nav: both
 (install-ubuntu-desktop)=
 # Install Ubuntu Desktop
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/tutorial/install-ubuntu/install-ubuntu-desktop).
+:::
+
 <!--
 Original source: <https://discourse.ubuntu.com/t/install-ubuntu-desktop/25312/>
 Original author: Oliver Smith <oliversmith@canonical.com>

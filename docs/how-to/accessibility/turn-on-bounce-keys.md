@@ -10,6 +10,10 @@ myst:
 (turn-on-bounce-keys)=
 # Turn on bounce keys
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/accessibility/mobility-impairments/turn-on-bounce-keys).
+:::
+
 Turn on *bounce keys* to ignore key presses that are rapidly repeated. For example, if you have hand tremors which cause you to press a key multiple times when you only want to press it once, you should turn on bounce keys.
 
 1. Open the Activities overview and start typing **accessibility**.

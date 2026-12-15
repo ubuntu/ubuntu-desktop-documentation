@@ -8,6 +8,10 @@ sequential_nav: both
 (the-linux-command-line-for-beginners)=
 # The Linux command line for beginners
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/tutorial/learn-the-command-line/the-linux-command-line-for-beginners).
+:::
+
 <!--
 Originally a Tutorial: https://discourse.ubuntu.com/t/the-linux-command-line-for-beginners/14304
 Editor: Thomas Bille

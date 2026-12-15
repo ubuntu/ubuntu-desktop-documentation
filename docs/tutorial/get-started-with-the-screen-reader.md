@@ -11,6 +11,10 @@ sequential_nav: both
 (get-started-with-the-screen-reader)=
 # Get started with the screen reader
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/tutorial/get-started-with-the-screen-reader).
+:::
+
 Ubuntu Desktop comes with the Orca screen reader. Orca is an open-source tool that reads text on your screen and lets you navigate the user interface using keyboard commands.
 
 Let's explore how to start the screen reader and use the Ubuntu Desktop interface without relying on vision.

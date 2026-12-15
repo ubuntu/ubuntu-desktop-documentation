@@ -6,6 +6,10 @@ myst:
 
 # Spellcheck preferences
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/orca-preferences/orca-preferences-spellcheck).
+:::
+
 Orca tries to provide a consistent user experience when interacting with application spell checkers. For applications where this enhanced support has been provided, you will find several options which you can adjust to get the verbosity level that works best for you.
 You can have both brief and verbose spell check information
 

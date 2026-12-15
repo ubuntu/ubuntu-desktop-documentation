@@ -10,6 +10,10 @@ myst:
 (encrypt-your-disk-with-tpm)=
 # Encrypt your disk with TPM
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/installation/disk-encryption/encrypt-your-disk-with-tpm).
+:::
+
 Hardware-backed disk encryption protects the data on your disk using the Trusted Platform Module (TPM) chip. It encrypts your Ubuntu installation and your whole disk. Compared to traditional encryption methods such as LUKS, hardware-backed disk encryption can provide more convenience or more security, depending on your configuration.
 
 To learn how this encryption works, see {ref}`hardware-backed-disk-encryption`.

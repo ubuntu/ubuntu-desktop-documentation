@@ -10,6 +10,10 @@ myst:
 (adjust-the-speed-of-the-mouse-and-touchpad)=
 # Adjust the speed of the mouse and touchpad
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/accessibility/mobility-impairments/adjust-the-speed-of-the-mouse-and-touchpad).
+:::
+
 If your pointer moves too fast or slow when you move your mouse or use your touchpad, you can adjust the pointer speed for these devices.
 
 1. Open the Activities overview and start typing **mouse & touchpad**.

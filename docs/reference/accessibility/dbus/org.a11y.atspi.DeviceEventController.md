@@ -1,5 +1,9 @@
 # org.a11y.atspi.DeviceEventController
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/at-spi-dbus-xml-interfaces/org.a11y.atspi.DeviceEventController).
+:::
+
 ## Description
 
 Legacy interface for keystroke listeners and generation of

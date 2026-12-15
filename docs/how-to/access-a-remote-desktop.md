@@ -11,6 +11,10 @@ relatedlinks: "[Console-based screen sharing](https://documentation.ubuntu.com/s
 (access-a-remote-desktop)=
 # Access a remote desktop
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/graphical-interface/access-a-remote-desktop).
+:::
+
 <!--
 Original tutorial: <https://discourse.ubuntu.com/t/access-a-remote-desktop/13965>
 Original author: Nicole Mikołajczyk <me@m4sk.in>

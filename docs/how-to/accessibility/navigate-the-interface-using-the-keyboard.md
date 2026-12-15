@@ -10,6 +10,10 @@ myst:
 (navigate-the-interface-using-the-keyboard)=
 # Navigate the interface using the keyboard
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/accessibility/mobility-impairments/navigate-the-interface-using-the-keyboard).
+:::
+
 You can navigate the Ubuntu Desktop interface without a mouse, touchpad or another pointing device, using only the keyboard. This is necessary for visually impaired users who are using the screen reader, also known as Orca. However, any Desktop user can use keyboard navigation.
 
 ## Launch applications using Activities

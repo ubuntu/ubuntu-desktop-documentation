@@ -10,6 +10,10 @@ myst:
 (what-is-the-menu-key)=
 # What is the Menu key?
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/graphical-interface/what-is-the-menu-key).
+:::
+
 The {kbd}`Menu` key, also known as the *Application* key, is a key found on some Windows-oriented keyboards. This key is usually on the bottom-right of the keyboard, next to the {kbd}`Ctrl` key, but it can be placed in a different location by keyboard manufacturers. It is usually depicted as a cursor hovering above a menu: {kbd}`≣🡴`.
 
 The primary function of this key is to launch a context menu with the keyboard rather than by clicking the right mouse button: this is useful if mouse or a similar device is not available, or when the right mouse button is not present.

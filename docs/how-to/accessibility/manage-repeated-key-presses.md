@@ -10,6 +10,10 @@ myst:
 (manage-repeated-key-presses)=
 # Manage repeated key presses
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/accessibility/mobility-impairments/manage-repeated-key-presses).
+:::
+
 By default, when you hold down a key on your keyboard, the letter or symbol will be repeated until you release the key. If you have difficulty picking your finger back up quickly enough, you can disable this feature, or change how long it takes before key presses start repeating, or how quickly key presses repeat.
 
 1. Open the Activities overview and start typing **accessibility**.

@@ -11,6 +11,10 @@ relatedlinks: "[BCDBoot &#32 Command-Line &#32 Options](https://learn.microsoft.
 (reconfigure-windows-to-use-ahci)=
 # Reconfigure Windows to use AHCI
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/installation/dual-boot/reconfigure-windows-to-use-ahci).
+:::
+
 If the Ubuntu installer detects RST, and Windows is installed on your system, these steps enable Ubuntu to install side by side with Windows, without any loss of data and functionality.
 
 To learn more about RST and its behavior with Ubuntu, see {ref}`intel-rst-during-ubuntu-installation`.

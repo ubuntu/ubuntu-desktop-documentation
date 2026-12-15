@@ -10,6 +10,10 @@ myst:
 (find-the-accessibility-menu)=
 # Find the accessibility menu
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/accessibility/find-the-accessibility-menu).
+:::
+
 The *accessibility menu* is where you can turn on some of the accessibility settings. You can find this menu by clicking the icon which looks like a person on the top bar.
 
 <!--

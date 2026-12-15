@@ -12,6 +12,10 @@ relatedlinks: "[Upgrading &#32 Lubuntu](https://manual.lubuntu.me/stable/D/upgra
 (upgrade-ubuntu-desktop)=
 # Upgrade Ubuntu Desktop
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/system-management/releases-and-support/upgrade-ubuntu-desktop).
+:::
+
 <!--
 Originally, this comes from a Tutorial and a Community Help Wiki pages:
 

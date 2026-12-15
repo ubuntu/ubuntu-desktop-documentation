@@ -10,6 +10,10 @@ myst:
 (read-documents-and-web-pages-using-the-screen-reader)=
 # Read documents and web pages using the screen reader
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/accessibility/visual-impairments/read-documents-and-web-pages-using-the-screen-reader).
+:::
+
 You can use the following screen reader commands to browse web pages, read longer text documents and navigate tables.
 
 To start the screen reader and learn its basic control, go to {ref}`get-started-with-the-screen-reader`.

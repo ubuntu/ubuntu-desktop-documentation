@@ -10,6 +10,10 @@ myst:
 (enable-smart-cards-in-snapped-browsers)=
 # Enable smart cards in snapped browsers
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/authentication/enable-smart-cards-in-snapped-browsers).
+:::
+
 <!--
 Authors: Marek Suchánek <marek.suchanek@canonical.com>, Nathan Teodosio <nathan.teodosio@canonical.com>
 -->

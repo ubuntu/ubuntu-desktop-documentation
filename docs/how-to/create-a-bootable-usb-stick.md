@@ -10,6 +10,10 @@ myst:
 (create-a-bootable-usb-stick)=
 # Create a bootable USB stick
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/installation/create-a-bootable-usb-stick).
+:::
+
 You can convert your USB stick (USB flash drive) into Ubuntu installation media. This is different from copying a file to the USB stick. Instead, use a specialized application to rewrite your USB stick with Ubuntu. Select an application depending on the system that you're currently using.
 
 With a bootable Ubuntu USB stick, you can:

@@ -10,6 +10,10 @@ myst:
 (start-an-application-at-login)=
 # Start an application at login
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/graphical-interface/start-an-application-at-login).
+:::
+
 You can set any application to start automatically at login.
 
 1. Go to {menuselection}`Settings --> Apps`.

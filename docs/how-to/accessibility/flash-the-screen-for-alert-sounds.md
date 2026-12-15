@@ -10,6 +10,10 @@ myst:
 (flash-the-screen-for-alert-sounds)=
 # Flash the screen for alert sounds
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/accessibility/hearing-impairments/flash-the-screen-for-alert-sounds).
+:::
+
 Your computer will play a simple alert sound for certain types of messages and events. If you have a hard time hearing these sounds, you can have either the entire screen or your current window visually flash whenever the alert sound is played.
 
 This can also be useful if you’re in an environment where you need your computer to be silent, such as in a library. See Choose or disable the alert sound to learn how to mute the alert sound, then enable visual alerts.

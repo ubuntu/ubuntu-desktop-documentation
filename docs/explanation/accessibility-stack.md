@@ -10,6 +10,10 @@ myst:
 (accessibility-stack)=
 # Accessibility stack
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/graphical-interface/accessibility-stack).
+:::
+
 ## Software interfaces for assistive technologies
 
 This section provides details on the components that make up Ubuntu Desktop's accessibility stack, their roles, dependencies, and how they all work together. There are also recommendations for developers and integrators who want to create applications that will work with Desktop's default assistive solutions as well as developers who want to create their own assistive solutions that would work on Desktop.

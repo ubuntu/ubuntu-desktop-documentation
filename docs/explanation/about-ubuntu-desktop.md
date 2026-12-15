@@ -7,6 +7,10 @@ myst:
 (about-ubuntu-desktop)=
 # About Ubuntu Desktop
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/about-ubuntu/about-ubuntu-desktop).
+:::
+
 Ubuntu Desktop is the most popular open-source operating system powering millions of PCs and laptops around the world.
 
 ## What can it do?

@@ -10,6 +10,10 @@ myst:
 (adjust-the-contrast)=
 # Adjust the contrast
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/accessibility/visual-impairments/adjust-the-contrast).
+:::
+
 You can adjust the contrast of windows and buttons so that they’re easier to see. This is not the same as changing the brightness of the whole screen; only parts of the user interface will change.
 
 1. Open the Activities overview and start typing **accessibility**.

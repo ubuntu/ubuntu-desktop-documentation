@@ -10,6 +10,10 @@ myst:
 (orca-structural-navigation-commands)=
 # Orca Structural Navigation commands
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/orca-structural-navigation-commands).
+:::
+
 The following commands navigate the document by headings, links and other elements. You can use them on web pages and in certain text editors. Learn more at {ref}`orca-navigate-the-document-structure`.
 
 Enable or disable Structural Navigation keys:

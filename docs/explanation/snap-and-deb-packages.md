@@ -11,6 +11,10 @@ relatedlinks: "[Get &#32; started &#32; with &#32; snaps](https://snapcraft.io/d
 (snap-and-deb-packages)=
 # Snap and deb packages
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/software/packages/snap-and-deb-packages).
+:::
+
 When installing apps on Ubuntu, you'll come across two official, recommended package formats: snap and deb packages.
 
 <!--

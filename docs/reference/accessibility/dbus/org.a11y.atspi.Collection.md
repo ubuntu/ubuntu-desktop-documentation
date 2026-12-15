@@ -1,5 +1,9 @@
 # org.a11y.atspi.Collection
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/at-spi-dbus-xml-interfaces/org.a11y.atspi.Collection).
+:::
+
 ## Description
 
 An ordered list of accessible objects, used to avoid iteration or client-side search of the object tree.

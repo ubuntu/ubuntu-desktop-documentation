@@ -10,6 +10,10 @@ myst:
 (read-screen-in-braille)=
 # Read the screen in Braille
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/accessibility/visual-impairments/read-screen-in-braille).
+:::
+
 The Orca screen reader can display the user interface on a refreshable Braille display. It uses the BRLTTY service, which provides access to the Linux console for a blind person using a refreshable Braille display.
 
 To learn the basic control of the screen reader, go to {ref}`get-started-with-the-screen-reader`.

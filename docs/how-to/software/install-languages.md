@@ -10,6 +10,10 @@ myst:
 (install-languages)=
 # Install languages
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/system-management/system-utilities/install-languages).
+:::
+
 When you install Ubuntu, the language that you select in the installer gets installed, together with English. You can add further languages.
 
 In addition to the user interface translations, installing a new language also enables various language support components such as dictionaries for spell checking, fonts and input methods.

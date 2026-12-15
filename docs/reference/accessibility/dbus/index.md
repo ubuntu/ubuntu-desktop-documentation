@@ -10,6 +10,10 @@ myst:
 (at-spi-dbus-xml-interfaces)=
 # AT-SPI DBus XML interfaces
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/at-spi-dbus-xml-interfaces/).
+:::
+
 AT-SPI (Assistive Technology Service Provider Interface) is the core of an accessibility stack for Ubuntu Desktop. 
 
 It provides a list of methods, signals, and properties provided by a D-Bus service, in an XML format. These methods define what operations an assistive technology can perform or request on UI elements.

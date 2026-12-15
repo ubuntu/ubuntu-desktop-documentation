@@ -11,6 +11,10 @@ relatedlinks: "[BitLocker &#32; overview &#32; by &#32; Microsoft](https://learn
 (bitlocker-during-ubuntu-installation)=
 # BitLocker during Ubuntu installation
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/reference/storage/bitlocker-during-ubuntu-installation).
+:::
+
 During the installation type step, the Ubuntu installer might inform you that you can't proceed without first deactivating Windows BitLocker.
 
 ![The BitLocker is enabled page](/images/installer/bitlocker-is-enabled.png) 

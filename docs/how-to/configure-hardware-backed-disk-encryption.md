@@ -10,6 +10,10 @@ myst:
 (configure-hardware-backed-disk-encryption)=
 # Configure hardware-backed disk encryption
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/installation/disk-encryption/configure-hardware-backed-disk-encryption).
+:::
+
 On an Ubuntu installation where the hardware-backed disk encryption (TPM/FDE) is enabled, you can configure certain security options. You can also recover access to your disk in certain scenarios.
 
 

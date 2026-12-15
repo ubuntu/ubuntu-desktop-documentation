@@ -11,6 +11,10 @@ relatedlinks: "[Console-based &#32 screen &#32 sharing](https://documentation.ub
 (share-your-desktop-remotely)=
 # Share your desktop remotely
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/graphical-interface/share-your-desktop-remotely).
+:::
+
 <!--
 Related test plan: <https://wiki.ubuntu.com/DesktopTeam/TestPlans/RemoteDesktop>
 -->

@@ -10,6 +10,10 @@ myst:
 (change-text-size-on-the-screen)=
 # Change text size on the screen
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/accessibility/visual-impairments/change-text-size-on-the-screen).
+:::
+
 If you have difficulty reading the text on your screen, you can change the size of the font.
 
 1. Open the Activities overview and start typing **accessibility**.

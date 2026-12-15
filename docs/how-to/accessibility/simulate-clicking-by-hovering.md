@@ -10,6 +10,10 @@ myst:
 (simulate-clicking-by-hovering)=
 # Simulate clicking by hovering
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/accessibility/mobility-impairments/simulate-clicking-by-hovering).
+:::
+
 You can click or drag simply by hovering your mouse pointer over a control or object on the screen. This is useful if you find it difficult to move the mouse and click at the same time. This feature is called **Hover Click** or **Dwell Click**.
 
 When Hover Click is enabled, you can move your mouse pointer over a control, let go of the mouse, and then wait for a while before the button will be clicked for you.
