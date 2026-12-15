@@ -34,6 +34,8 @@ You benefit from getting the latest software, including new security patches, an
 If you're upgrading from a very outdated release, you might have to repeat the upgrade process several times.
 
 Ubuntu only supports sequential upgrades: from one Long Term Support (LTS) release to the next, or from one interim release to the next.
+
+Upgrades are usually enabled a couple of days to a few weeks after the release is out, once the upgrade process is deemed stable.
 :::
 
 
